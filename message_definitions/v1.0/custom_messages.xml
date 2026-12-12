@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<mavlink>
+	<!-- Include the standard MAVLink message definitions -->
+    <include>common.xml</include>
+
+    <messages>
+       <message id="12922" name="MPPT_STATUS">
+	<description>
+		MPPT telemetry status containing electrical measurements
+		and temperature data from two MPPT boards.
+	</description>
+
+	<field type="uint64_t" name="timestamp" units="us">Time since system start in microseconds.</field>
+	<field type="float" name="input_voltage_1" units="V">Input voltage of MPPT board 1.</field>
+	<field type="float" name="input_current_1" units="A">Input current of MPPT board 1.</field>
+	<field type="float" name="output_voltage_1" units="V">Output voltage of MPPT board 1.</field>
+	<field type="float" name="output_current_1" units="A">Output current of MPPT board 1.</field>
+	<field type="float" name="temperature_1" units="degC">Temperature of MPPT board 1.</field>
+	<field type="float" name="input_voltage_2" units="V">Input voltage of MPPT board 2.</field>
+	<field type="float" name="input_current_2" units="A">Input current of MPPT board 2.</field>
+	<field type="float" name="output_voltage_2" units="V">Output voltage of MPPT board 2.</field>
+	<field type="float" name="output_current_2" units="A">Output current of MPPT board 2.</field>
+	<field type="float" name="temperature_2" units="degC">Temperature of MPPT board 2.</field>
+	</message>
+    </messages>
+</mavlink>
